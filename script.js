@@ -1,15 +1,10 @@
-let numUm = Number(prompt("insira um número")); 
- 
-if (isNaN(numUm)) {
-     alert("Insira um número");
- } else {
-    
-    for (let i = 1; i < 11; i = i + 1) {
-        
-        let multiplicação = numUm*i;
+let menu 
+do {
 
-        alert(`${numUm} X ${i} = ${multiplicação}`);
-        
-    }
+    menu = Number(prompt("1- insira o produto; 2- listar produtos; 3- sair  "));
 
- }
+} while (menu != 3) {
+    alert("sistema encerrado");
+}
+
+
