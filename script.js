@@ -1,8 +1,11 @@
-let mensagem = "";
+let soma = 0;
+let i = 1;
 
-for ( let i = 10; i >= 1; i -= 1) {
-
-    mensagem = `${mensagem} ${i}`;
-
-    alert(mensagem);
+while (i < 11) {
+      
+    soma = soma + i;
+    i = i + 1;
+   
+    alert(` A soma dos numeros é ${soma}`);
 }
+
