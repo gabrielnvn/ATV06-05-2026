@@ -10,9 +10,9 @@ let media = 0;
             alert("Insira um número");
             
         } else {
-            soma = soma + numUm
-            quantidadedenumeros = quantidadedenumeros + 1 
-            media = soma / quantidadedenumeros
+            soma = soma + numUm;
+            quantidadedenumeros = quantidadedenumeros + 1; 
+            media = soma / quantidadedenumeros;
         }
     } 
     alert(`Você digitou ${quantidadedenumeros} numeros.
