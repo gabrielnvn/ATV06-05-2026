@@ -1,11 +1,15 @@
-let soma = 0;
-let i = 1;
+let numUm = Number(prompt("insira um número")); 
+ 
+if (isNaN(numUm)) {
+     alert("Insira um número");
+ } else {
+    
+    for (let i = 1; i < 11; i = i + 1) {
+        
+        let multiplicação = numUm*i;
 
-while (i < 11) {
-      
-    soma = soma + i;
-    i = i + 1;
-   
-    alert(` A soma dos numeros é ${soma}`);
-}
+        alert(`${numUm} X ${i} = ${multiplicação}`);
+        
+    }
 
+ }
